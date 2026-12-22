@@ -18,11 +18,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=smashah&show_icons=true&count_private=true" alt="smashah" /></p>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#3618](https://github.com/open-wa/wa-automate-nodejs/pull/3618) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-2. 💪 Opened PR [#3618](https://github.com/open-wa/wa-automate-nodejs/pull/3618) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-3. ❌ Merged PR [#3610](https://github.com/open-wa/wa-automate-nodejs/pull/3610) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-4. 🗣 Commented on [#3610](https://github.com/open-wa/wa-automate-nodejs/issues/3610) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-5. 🗣 Commented on [#3606](https://github.com/open-wa/wa-automate-nodejs/issues/3606) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
+1. 💪 Opened PR [#6](https://github.com/toolsfam/awesome-local-first-tools/pull/6) in [toolsfam/awesome-local-first-tools](https://github.com/toolsfam/awesome-local-first-tools)
+2. 💪 Opened PR [#161](https://github.com/ZihangDong/awesome-free-browser-tools/pull/161) in [ZihangDong/awesome-free-browser-tools](https://github.com/ZihangDong/awesome-free-browser-tools)
+3. ❌ Merged PR [#3618](https://github.com/open-wa/wa-automate-nodejs/pull/3618) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
+4. 💪 Opened PR [#3618](https://github.com/open-wa/wa-automate-nodejs/pull/3618) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
+5. ❌ Merged PR [#3610](https://github.com/open-wa/wa-automate-nodejs/pull/3610) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
 <!--END_SECTION:activity-->
 
 ### Blogs posts
