@@ -18,11 +18,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=smashah&show_icons=true&count_private=true" alt="smashah" /></p>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
-2. 💪 Opened PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
-3. ❌ Merged PR [#3622](https://github.com/open-wa/wa-automate-nodejs/pull/3622) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-4. 💪 Opened PR [#3622](https://github.com/open-wa/wa-automate-nodejs/pull/3622) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
-5. 💪 Opened PR [#6](https://github.com/toolsfam/awesome-local-first-tools/pull/6) in [toolsfam/awesome-local-first-tools](https://github.com/toolsfam/awesome-local-first-tools)
+1. 💪 Opened PR [#4978](https://github.com/onetimesecret/onetimesecret/pull/4978) in [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret)
+2. ❌ Merged PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
+3. 💪 Opened PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
+4. ❌ Merged PR [#3622](https://github.com/open-wa/wa-automate-nodejs/pull/3622) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
+5. 💪 Opened PR [#3622](https://github.com/open-wa/wa-automate-nodejs/pull/3622) in [open-wa/wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)
 <!--END_SECTION:activity-->
 
 ### Blogs posts
