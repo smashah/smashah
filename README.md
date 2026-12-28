@@ -18,11 +18,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=smashah&show_icons=true&count_private=true" alt="smashah" /></p>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#43](https://github.com/smashah/traicer/pull/43) in [smashah/traicer](https://github.com/smashah/traicer)
-2. 💪 Opened PR [#43](https://github.com/smashah/traicer/pull/43) in [smashah/traicer](https://github.com/smashah/traicer)
-3. 💪 Opened PR [#4978](https://github.com/onetimesecret/onetimesecret/pull/4978) in [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret)
-4. ❌ Merged PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
-5. 💪 Opened PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
+1. 💪 Opened PR [#44](https://github.com/smashah/traicer/pull/44) in [smashah/traicer](https://github.com/smashah/traicer)
+2. ❌ Merged PR [#43](https://github.com/smashah/traicer/pull/43) in [smashah/traicer](https://github.com/smashah/traicer)
+3. 💪 Opened PR [#43](https://github.com/smashah/traicer/pull/43) in [smashah/traicer](https://github.com/smashah/traicer)
+4. 💪 Opened PR [#4978](https://github.com/onetimesecret/onetimesecret/pull/4978) in [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret)
+5. ❌ Merged PR [#123](https://github.com/smashah/peardrop/pull/123) in [smashah/peardrop](https://github.com/smashah/peardrop)
 <!--END_SECTION:activity-->
 
 ### Blogs posts
