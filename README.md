@@ -18,11 +18,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=smashah&show_icons=true&count_private=true" alt="smashah" /></p>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
-2. 💪 Opened PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
-3. ❌ Merged PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
-4. 💪 Opened PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
-5. ❌ Merged PR [#50](https://github.com/smashah/traicer/pull/50) in [smashah/traicer](https://github.com/smashah/traicer)
+1. ❌ Merged PR [#53](https://github.com/smashah/traicer/pull/53) in [smashah/traicer](https://github.com/smashah/traicer)
+2. 💪 Opened PR [#53](https://github.com/smashah/traicer/pull/53) in [smashah/traicer](https://github.com/smashah/traicer)
+3. ❌ Merged PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
+4. 💪 Opened PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
+5. ❌ Merged PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
 <!--END_SECTION:activity-->
 
 ### Blogs posts
