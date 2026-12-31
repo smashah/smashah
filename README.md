@@ -18,11 +18,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=smashah&show_icons=true&count_private=true" alt="smashah" /></p>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
-2. ❌ Merged PR [#50](https://github.com/smashah/traicer/pull/50) in [smashah/traicer](https://github.com/smashah/traicer)
-3. 💪 Opened PR [#50](https://github.com/smashah/traicer/pull/50) in [smashah/traicer](https://github.com/smashah/traicer)
-4. ❌ Merged PR [#49](https://github.com/smashah/traicer/pull/49) in [smashah/traicer](https://github.com/smashah/traicer)
-5. ❗️ Opened issue [#2](https://github.com/JosssphZhou/dji-vibe-mic/issues/2) in [JosssphZhou/dji-vibe-mic](https://github.com/JosssphZhou/dji-vibe-mic)
+1. ❌ Merged PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
+2. 💪 Opened PR [#52](https://github.com/smashah/traicer/pull/52) in [smashah/traicer](https://github.com/smashah/traicer)
+3. ❌ Merged PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
+4. 💪 Opened PR [#51](https://github.com/smashah/traicer/pull/51) in [smashah/traicer](https://github.com/smashah/traicer)
+5. ❌ Merged PR [#50](https://github.com/smashah/traicer/pull/50) in [smashah/traicer](https://github.com/smashah/traicer)
 <!--END_SECTION:activity-->
 
 ### Blogs posts
